@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:28:27.354Z",
+  "generatedAt": "2026-12-05T04:54:00.355Z",
   "categories": [
     {
       "id": "airway",
@@ -79,9 +79,9 @@
       "description": "CICO decision tree, ASA 2022/DAS 2025-aligned, scalpel cric technique, LEMON/RODS/SHORT assessment tools.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -764,9 +764,9 @@
       "description": "AHTR vs. TRALI vs. TACO side-by-side, why TACO and TRALI need opposite fluid strategies, StatPearls/ASH-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -1127,9 +1127,9 @@
       "description": "Why post-event benzos can't undo recall, BIS vs. ETAC trial evidence, ASA Practice Advisory-aligned prevention and postop workup.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -1434,9 +1434,9 @@
       "description": "Gurd and Wilson criteria, supportive-care-only management, cerebral fat embolism as the easy-to-miss isolated-neuro variant.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -1759,11 +1759,11 @@
         },
         {
           "color": "teal",
-          "text": "ASRA 2020-ALIGNED"
+          "text": "ASRA CHECKLIST v1.1"
         },
         {
           "color": "amber",
-          "text": "3-MINUTE WINDOW"
+          "text": "LIPID EARLY"
         }
       ],
       "category": "anesthesia-perioperative-crises",
@@ -1773,16 +1773,16 @@
       "description": "ASRA 2020 lipid emulsion protocol, modified ACLS, max doses by agent, prevention during regional blocks.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-03",
-      "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-03",
+      "lastVerified": "2026-12-05",
+      "lastVerifiedIsInferred": false,
+      "reviewDue": "2027-06-05",
       "sections": [
         {
           "id": "treatment",
           "num": "01",
           "color": "red",
           "title": "Emergency Management & Immediate Actions",
-          "tagline": "You have roughly a 3-minute window from recognition to lipid emulsion running before hypoxia and acidosis make the cardiac blockade harder to reverse.",
+          "tagline": "Give lipid emulsion at the first signs of serious LAST, not as a last resort. Delay costs more of its benefit than dose or bolus speed does.",
           "blocks": [
             {
               "type": "steps",
@@ -1791,31 +1791,31 @@
                   "num": "1",
                   "color": "red",
                   "title": "Stop injecting local anesthetic, call for help",
-                  "html": "<p>Get the LAST rescue kit (lipid emulsion, syringes, checklist).</p>\n<p>Ask for a \"designated reader\" to run the ASRA checklist out loud — improves adherence under stress.</p>"
+                  "html": "<p>Get the LAST rescue kit (lipid emulsion, syringes, checklist). Consider administering lipid emulsion early, and consider alerting a cardiopulmonary bypass team now.</p>\n<p>Ask for a \"designated reader\" to run the ASRA checklist out loud — it improves adherence under stress.</p>"
                 },
                 {
                   "num": "2",
                   "color": "amber",
                   "title": "Manage the airway",
-                  "html": "<p>100% O₂, prevent hypoxia and acidosis — both potentiate LAST.</p>\n<p>Low threshold for intubation if seizing or obtunded.</p>"
+                  "html": "<p>100% O₂ and avoid hyperventilation. Prevent hypoxia and acidosis — both potentiate LAST.</p>\n<p>Low threshold for intubation if seizing or obtunded.</p>"
                 },
                 {
                   "num": "3",
                   "color": "teal",
                   "title": "Suppress seizures with benzodiazepines",
-                  "html": "<p>First-line.</p>\n<p>If only propofol is available, use small <span class=\"d\">20 mg</span> increments — larger doses worsen cardiovascular depression on top of the LA-induced depression already present.</p>\n<p>Propofol is <b>not</b> a substitute for lipid emulsion; its lipid content is far too low to act as one.</p>"
+                  "html": "<p>First-line.</p>\n<p>If only propofol is available, use a low dose, e.g. <span class=\"d\">20 mg</span> increments (ASRA checklist) — larger doses add cardiovascular depression on top of the LA-induced depression already present.</p>\n<p>Propofol is <b>not</b> a substitute for lipid emulsion; its lipid content is far too low to act as one.</p>"
                 },
                 {
                   "num": "4",
                   "color": "red",
-                  "title": "Start 20% lipid emulsion — ASRA 2020 regimen",
-                  "html": "<ul>\n<li><b>≥70 kg:</b> bolus <span class=\"d\">100 mL</span> over 2–3 min, then infuse <span class=\"d\">250 mL</span> over 15–20 min.</li>\n<li><b>&lt;70 kg:</b> bolus <span class=\"d\">1.5 mL/kg</span> over 2–3 min, then infuse <span class=\"d\">0.25 mL/kg/min</span> (consider a pump if &lt;40 kg).</li>\n</ul>\n<p>If unstable: repeat the bolus and double the infusion rate.</p>\n<p>Maximum total dose <span class=\"d\">12 mL/kg</span>. Continue ≥15 minutes once stable.</p>\n<p>Order of bolus vs. infusion isn't critical — get it running.</p>"
+                  "title": "Start 20% lipid emulsion — ASRA checklist v1.1 regimen",
+                  "html": "<ul>\n<li><b>Over 70 kg:</b> bolus <span class=\"d\">~100 mL</span> over 2–3 min, then infuse <span class=\"d\">~250 mL</span> over 15–20 min.</li>\n<li><b>70 kg or less:</b> bolus <span class=\"d\">~1.5 mL/kg</span> over 2–3 min, then infuse <span class=\"d\">~0.25 mL/kg/min</span> (consider a pump if &lt;40 kg).</li>\n</ul>\n<p>If still unstable: repeat the bolus (once or twice) and double the infusion rate.</p>\n<p>Maximum lipid dose <span class=\"d\">12 mL/kg</span>. Continue the infusion &gt;15 minutes once hemodynamically stable.</p>\n<p>Order (bolus or infusion) and method (by hand, roller clamp, or pump) aren't critical — get it running.</p>\n<p><b>Dose on actual weight</b> — it's the fastest number in a crisis, the checklist names no weight basis, and it matches the Critical Vector calculators. No lipid regimen has been validated in humans: there are no dose-finding trials, and the 1.5 mL/kg figure comes from animal studies and case reports. The fixed ~100 mL bolus over 70 kg keeps actual weight from pushing the bolus higher in heavier patients.</p>"
                 },
                 {
                   "num": "5",
                   "color": "amber",
                   "title": "Modify ACLS — this is not a standard arrest",
-                  "html": "<p>Epinephrine, if needed for arrhythmia or hypotension, at a reduced dose <span class=\"d\">&lt;1 mcg/kg</span> — standard 1 mg ACLS boluses can trigger lethal arrhythmias in an LA-poisoned heart.</p>\n<p><b>Avoid vasopressin, calcium channel blockers, beta-blockers, and additional local anesthetic</b> as antiarrhythmics — all worsen outcomes in this specific arrest physiology.</p>"
+                  "html": "<p>Epinephrine, if needed for arrhythmia or hypotension: smaller than normal doses, starting at <span class=\"d\">&lt;1 mcg/kg</span> (about 70 mcg or less in a 70 kg adult) — standard 1 mg ACLS boluses can trigger lethal arrhythmias in an LA-poisoned heart.</p>\n<p><b>Avoid vasopressin, calcium channel blockers, beta-blockers, and additional local anesthetic</b> as antiarrhythmics — all worsen outcomes in this specific arrest physiology.</p>"
                 },
                 {
                   "num": "6",
@@ -1826,8 +1826,8 @@
                 {
                   "num": "7",
                   "color": "teal",
-                  "title": "Monitor after stabilization",
-                  "html": "<p>Continue lipid infusion ≥15 minutes past hemodynamic stability.</p>\n<p>Watch for recurrence — LA redistribution can cause delayed relapse.</p>"
+                  "title": "Once stable, observe",
+                  "html": "<p>Continue lipid infusion &gt;15 minutes past hemodynamic stability.</p>\n<p>Observe at least <span class=\"d\">2 h</span> after a seizure, <span class=\"d\">4–6 h</span> after cardiovascular instability, and as appropriate after cardiac arrest (ASRA checklist).</p>\n<p>Watch for recurrence — LA redistribution can cause delayed relapse.</p>"
                 }
               ]
             },
@@ -1835,7 +1835,7 @@
               "type": "alert",
               "color": "red",
               "title": "Standard code doses of epinephrine can kill this patient",
-              "html": "1 mg epinephrine boluses are appropriate for a normal arrest and dangerous in LAST. Reduced dosing (&lt;1 mcg/kg) and avoidance of vasopressin/CCB/BB is a deliberate, LAST-specific deviation from standard ACLS — not an error."
+              "html": "1 mg epinephrine boluses are appropriate for a normal arrest and dangerous in LAST. Reduced dosing (start &lt;1 mcg/kg) and avoidance of vasopressin, calcium channel blockers, beta-blockers, and local anesthetics (no lidocaine for the arrhythmia) is a deliberate, LAST-specific deviation from standard ACLS — not an error."
             }
           ]
         },
@@ -1849,7 +1849,7 @@
             {
               "type": "box",
               "color": "teal",
-              "html": "<p>LAST results from elevated plasma concentrations of local anesthetic — most often from inadvertent intravascular injection during a nerve block, less often from cumulative absorption after a large-volume block or infusion. Local anesthetics block sodium channels everywhere, not just at the injection site: at toxic plasma levels they disrupt CNS inhibitory/excitatory balance and cardiac conduction simultaneously.</p>\n    <p>Estimated incidence is roughly 1.8 per 1,000 peripheral nerve blocks by signs/symptoms, and closer to 1 in 384 surgeries with a block by lipid-emulsion-use as a surrogate marker in some populations — for a \"rare\" event, not actually rare. Lidocaine is the most commonly implicated agent overall (44% of reported cases, reflecting its frequency of use), but bupivacaine carries the narrowest safety margin and the greatest cardiotoxicity per dose; ropivacaine has a comparatively better safety profile.</p>"
+              "html": "<p>LAST results from elevated plasma concentrations of local anesthetic — most often from inadvertent intravascular injection during a nerve block, less often from cumulative absorption after a large-volume block or infusion. Local anesthetics block sodium channels everywhere, not just at the injection site: at toxic plasma levels they disrupt CNS inhibitory/excitatory balance and cardiac conduction simultaneously.</p>\n    <p>Estimated incidence is about 1 per 1,000 local anesthetic administrations. In a US database of 238,473 joint-replacement patients with peripheral nerve blocks, LAST or its surrogates (seizure, arrest, lipid use) occurred in 1.8 per 1,000, and day-of-surgery lipid use after knee replacement reached 0.26% (about 1 in 384) by 2014 — for a \"rare\" event, not actually rare. Lidocaine is the most commonly implicated agent overall (44% of reported cases, reflecting its frequency of use), but bupivacaine carries the narrowest safety margin and the greatest cardiotoxicity per dose; ropivacaine has a comparatively better safety profile.</p>\n    <p>Poison-center data show LA poisoning reports falling since the 2010 advisories, but lidocaine poisoning and deaths rising — increasingly from intravenous lidocaine outside the OR, not from nerve blocks.</p>"
             }
           ]
         },
@@ -1889,7 +1889,7 @@
                 ],
                 [
                   "Timing",
-                  "Most cases begin within minutes of injection, but severe manifestations have been reported up to 6 hours later — keep suspicion up for delayed presentation, not just the immediate post-injection window."
+                  "Symptoms typically begin within 1–5 minutes of injection, but severe manifestations have been reported up to 6 hours after symptom onset, and delayed presentations are more common with continuous infusions, large-volume infiltration, and liposomal bupivacaine — keep suspicion up beyond the immediate post-injection window."
                 ]
               ]
             }
@@ -1905,7 +1905,7 @@
             {
               "type": "box",
               "color": "blue",
-              "html": "<ul>\n      <li><b>Every site using LA at toxic-capable doses stocks 20% lipid emulsion</b> and basic resuscitation equipment — not just the OR. Outpatient and procedural settings are exactly where delayed rescue kills.</li>\n      <li><b>Aspirate before injecting</b>, use incremental dosing rather than a single large bolus, and use ultrasound guidance for regional blocks — ultrasound guidance measurably reduces LAST risk versus landmark/nerve-stimulator technique.</li>\n      <li><b>Calculate the maximum dose before you draw it up</b>, using ideal body weight, not actual weight, in patients where the two diverge significantly.</li>\n      <li><b>Reduce dose at the extremes of age</b> (under 4 months or over 70 years) and in patients with cardiac conduction defects, ischemic heart disease, or hepatic dysfunction — generally 10–20% dose reduction.</li>\n      <li><b>Have the LAST checklist physically posted or in the kit</b> — a printed/electronic checklist and a designated reader measurably improves adherence during an actual event.</li>\n      <li><b>Toxicity is additive across agents</b> — account for cumulative dose if more than one local anesthetic is used in the same case or within the same 4-hour window.</li>\n    </ul>"
+              "html": "<ul>\n      <li><b>Every site using LA at toxic-capable doses stocks 20% lipid emulsion</b> and basic resuscitation equipment — not just the OR. Outpatient and procedural settings are exactly where delayed rescue kills.</li>\n      <li><b>Aspirate before injecting</b>, use incremental dosing rather than a single large bolus, and use ultrasound guidance for regional blocks — ultrasound guidance measurably reduces LAST risk versus landmark/nerve-stimulator technique.</li>\n      <li><b>Calculate the maximum dose before you draw it up</b>, and respect the absolute ceiling as well as the mg/kg figure. The Critical Vector calculators use actual body weight capped at the label maximum; in obesity, ASRA suggests lean body weight, so consider the lower of the two.</li>\n      <li><b>Reduce dose in infants</b> — amides about 30% lower under 6 months (AAP/AAPD) — <b>and in the elderly or frail</b> (generally 10–20% lower), and in patients with cardiac conduction defects, ischemic heart disease or heart failure, pregnancy, or hepatic dysfunction (especially for repeat doses and infusions).</li>\n      <li><b>Have the LAST checklist physically posted or in the kit</b> — a printed/electronic checklist and a designated reader measurably improves adherence during an actual event.</li>\n      <li><b>Toxicity is additive across agents</b> — keep the sum of each agent's fraction of its own maximum at 1 or less, and count everything given in the same case, including surgical infiltration.</li>\n    </ul>"
             }
           ]
         },
@@ -1914,42 +1914,56 @@
           "num": "05",
           "color": "teal",
           "title": "Maximum Recommended Doses by Agent",
-          "tagline": "There's no lab that predicts LAST before it happens — the equivalent \"numbers to know\" here are the weight-based ceilings that keep you from causing it.",
+          "tagline": "There's no lab that predicts LAST before it happens — the equivalent \"numbers to know\" here are the ceilings that keep you from causing it. Single-dose maximum = the lower of mg/kg × weight and the absolute ceiling. Same numbers as the Critical Vector LA max-dose calculators.",
           "blocks": [
             {
               "type": "table",
               "headers": [
                 "Agent",
-                "Max dose alone",
-                "Max dose with epinephrine"
+                "Plain",
+                "With epinephrine"
               ],
               "rows": [
                 [
-                  "Bupivacaine / Levobupivacaine",
-                  "2 mg/kg",
-                  "3 mg/kg"
+                  "Lidocaine",
+                  "4.5 mg/kg, max 300 mg",
+                  "7 mg/kg, max 500 mg"
+                ],
+                [
+                  "Bupivacaine",
+                  "175 mg (adult; label gives no mg/kg)",
+                  "225 mg (adult); 400 mg per 24 h. Not recommended under 12 y."
                 ],
                 [
                   "Ropivacaine",
-                  "3 mg/kg",
-                  "~3.5 mg/kg (less consistently increased by epi than others)"
-                ],
-                [
-                  "Lidocaine",
-                  "4.5–5 mg/kg",
-                  "7 mg/kg"
+                  "3 mg/kg, max 250 mg",
+                  "Same (no separate epinephrine maximum)"
                 ],
                 [
                   "Mepivacaine",
-                  "5 mg/kg",
-                  "7 mg/kg"
+                  "5 mg/kg, max 400 mg",
+                  "No US injectable product with epinephrine (label: 7 mg/kg \"not recommended\")"
+                ],
+                [
+                  "Chloroprocaine (ester)",
+                  "11 mg/kg, max 800 mg",
+                  "14 mg/kg, max 1,000 mg"
                 ],
                 [
                   "Prilocaine",
-                  "6 mg/kg",
-                  "8 mg/kg (methemoglobinemia risk above ~8 mg/kg regardless of toxicity)"
+                  "6 mg/kg, max 400 mg",
+                  "8 mg/kg, max 600 mg (methemoglobinemia risk at high doses)"
+                ],
+                [
+                  "Liposomal bupivacaine (Exparel)",
+                  "Infiltration max 266 mg; 6 to &lt;17 y 4 mg/kg up to 266 mg",
+                  "Avoid other LAs for 96 h after; count it toward the bupivacaine total"
                 ]
               ]
+            },
+            {
+              "type": "xref",
+              "html": "<b>Where these come from:</b> current US labels (lidocaine, bupivacaine, ropivacaine, mepivacaine, chloroprocaine, Exparel) and El-Boghdadly 2018 for prilocaine and ropivacaine mg/kg. Textbook figures differ (e.g., bupivacaine 2–2.5 mg/kg); all maximums are expert consensus, not trial evidence. Topical airway and tumescent lidocaine follow different rules and aren't covered here."
             },
             {
               "type": "xref",
@@ -1967,7 +1981,7 @@
             {
               "type": "box",
               "color": "purple",
-              "html": "<p><b>Why lipid emulsion works — the \"lipid sink/shuttle\" mechanism:</b> local anesthetics are lipophilic.</p>\n<p>Infused lipid emulsion was originally thought to simply sequester (\"sink\") free drug out of plasma, pulling it away from the heart and brain.</p>\n<p>Current understanding favors a \"shuttle\" model instead: lipid redistributes local anesthetic away from high-perfusion, high-toxicity-risk organs (heart, brain) toward storage/metabolism sites (muscle, liver).</p>\n<p>Lipid also has an independent cardiotonic effect — increased contractility and blood pressure support — separate from its sequestration role, which is part of why it works even before drug redistribution is complete.</p>\n    <p><b>Why epinephrine dosing is reduced, not eliminated:</b> epinephrine is still used for hemodynamic support, but LA-blocked myocardium responds differently to catecholamine surges than a normal ischemic arrest — full ACLS doses have been linked to worsened arrhythmia and reduced effectiveness of lipid rescue in animal and case-report data, which is the basis for the &lt;1 mcg/kg recommendation.</p>\n    <p><b>Why vasopressin, CCBs, and beta-blockers are avoided:</b> the LA-poisoned heart is already profoundly depressed at the sodium-channel level. Vasopressin has been associated with worsened outcomes (including pulmonary hemorrhage) in this specific setting; CCBs and beta-blockers add further conduction/contractility depression on top of an already-blocked heart, risking irreversible asystole.</p>\n    <p><b>Why benzodiazepines over propofol for seizures:</b> propofol causes independent cardiovascular depression, which compounds the LA-induced depression already present — exactly the wrong direction when the heart is the organ you're trying to protect. It also doesn't carry enough lipid to function as rescue therapy, despite superficially \"being a lipid.\"</p>\n    <p><b>Why resuscitation is prolonged beyond a normal arrest timeline:</b> case reports and registry data show good neurologic outcomes after unusually long resuscitations in LAST arrests when lipid emulsion and modified ACLS are used correctly — the pathophysiology is reversible in a way a primary cardiac arrest often isn't, which justifies escalating to CPB/ECMO rather than terminating on standard timelines.</p>"
+              "html": "<p><b>Why lipid emulsion works — the \"lipid sink/shuttle\" mechanism:</b> local anesthetics are lipophilic.</p>\n<p>Infused lipid emulsion was originally thought to simply sequester (\"sink\") free drug out of plasma, pulling it away from the heart and brain.</p>\n<p>Current understanding favors a \"shuttle\" model instead: lipid redistributes local anesthetic away from high-perfusion, high-toxicity-risk organs (heart, brain) toward storage/metabolism sites (muscle, liver).</p>\n<p>Lipid also has an independent cardiotonic effect — increased contractility and blood pressure support — separate from its sequestration role, which is part of why it works even before drug redistribution is complete.</p>\n    <p><b>Why epinephrine dosing is reduced, not eliminated:</b> epinephrine is still used for hemodynamic support, but LA-blocked myocardium responds differently to catecholamine surges than a normal ischemic arrest — full ACLS doses have been linked to worsened arrhythmia and reduced effectiveness of lipid rescue in animal and case-report data, which is the basis for starting at &lt;1 mcg/kg.</p>\n    <p><b>Why early lipid matters more than the exact dose:</b> the 2020 checklist deliberately simplified dosing because precise volumes aren't supported by experimental data. A 2026 pharmacokinetic model of IV bupivacaine overdose found that starting lipid late erased most of its benefit, far more than bolus speed or total dose changed it — hypothesis-generating, but consistent with \"consider lipid early.\"</p>\n    <p><b>Why vasopressin, CCBs, and beta-blockers are avoided:</b> the LA-poisoned heart is already profoundly depressed at the sodium-channel level. In a rat bupivacaine-arrest model, vasopressin (alone or with epinephrine) gave worse hemodynamics, perfusion, and acidosis than lipid, with more pulmonary edema; CCBs and beta-blockers add further conduction/contractility depression on top of an already-blocked heart, risking irreversible asystole.</p>\n    <p><b>Why benzodiazepines over propofol for seizures:</b> propofol causes independent cardiovascular depression, which compounds the LA-induced depression already present — exactly the wrong direction when the heart is the organ you're trying to protect. It also doesn't carry enough lipid to function as rescue therapy, despite superficially \"being a lipid.\"</p>\n    <p><b>Why resuscitation is prolonged beyond a normal arrest timeline:</b> case reports and registry data show good neurologic outcomes after unusually long resuscitations in LAST arrests when lipid emulsion and modified ACLS are used correctly — the pathophysiology is reversible in a way a primary cardiac arrest often isn't, which justifies escalating to CPB/ECMO rather than terminating on standard timelines.</p>"
             }
           ]
         },
@@ -2023,7 +2037,7 @@
             {
               "type": "box",
               "color": "teal",
-              "html": "<p><b>Acute phase:</b> LAST is a clinical diagnosis based on temporal relationship to LA administration plus the CNS/CV pattern above — there's no confirmatory point-of-care test. Serum LA levels can be sent but rarely change acute management.</p>\n    <p><b>Monitoring:</b> continuous ECG, blood pressure, and pulse oximetry through resuscitation and recovery. Repeat neuro checks once sedation/seizure activity clears.</p>\n    <p><b>Disposition:</b> admit for monitoring after any LAST event with cardiovascular involvement or seizure — recurrence after apparent stabilization has been reported due to LA redistribution. Isolated, rapidly resolved prodromal symptoms without seizure or arrhythmia may be observed for a shorter period per institutional protocol, but err toward longer observation with any cardiac involvement.</p>\n    <p><b>After the event:</b> document the total LA dose given and route, report the event per institutional/departmental safety process, and review the case for a modifiable cause (dose, technique, ultrasound use) before the next block.</p>"
+              "html": "<p><b>Acute phase:</b> LAST is a clinical diagnosis based on temporal relationship to LA administration plus the CNS/CV pattern above — there's no confirmatory point-of-care test. Serum LA levels can be sent but rarely change acute management.</p>\n    <p><b>Monitoring:</b> continuous ECG, blood pressure, and pulse oximetry through resuscitation and recovery. Repeat neuro checks once sedation/seizure activity clears.</p>\n    <p><b>Disposition:</b> the ASRA checklist sets minimum observation once stable: 2 hours after a seizure, 4–6 hours after cardiovascular instability, and as appropriate (usually ICU) after cardiac arrest. Recurrence after apparent stabilization has been reported due to LA redistribution, and later with infusions or liposomal bupivacaine, so admit after any cardiovascular event. Isolated, rapidly resolved prodromal symptoms without seizure or arrhythmia may be observed for a shorter period per institutional protocol.</p>\n    <p><b>After the event:</b> document the total LA dose given and route, report the event per institutional/departmental safety process, and review the case for a modifiable cause (dose, technique, ultrasound use) before the next block.</p>"
             }
           ]
         },
@@ -2039,15 +2053,43 @@
               "items": [
                 {
                   "tier": "PRIMARY",
-                  "html": "Neal JM, Neal EJ, Weinberg GL. American Society of Regional Anesthesia and Pain Medicine Local Anesthetic Systemic Toxicity Checklist: 2020 version. <i>Reg Anesth Pain Med.</i> 2021;46(1):81–82."
+                  "html": "Neal JM, Neal EJ, Weinberg GL. American Society of Regional Anesthesia and Pain Medicine Local Anesthetic Systemic Toxicity Checklist: 2020 version. <i>Reg Anesth Pain Med.</i> 2021;46(1):81–82. doi:10.1136/rapm-2020-101986"
                 },
                 {
                   "tier": "PRIMARY",
-                  "html": "ASRA Checklist for Treatment of Local Anesthetic Systemic Toxicity, v1.1, 2020. asra.com."
+                  "html": "ASRA Pain Medicine. Checklist for Treatment of Local Anesthetic Systemic Toxicity, © 2020, v1.1. asra.com (read 2026-12-05; ASRA says an update is expected in early 2027)."
                 },
                 {
                   "tier": "GUIDELINE",
-                  "html": "Neal JM, Barrington MJ, Fettiplace MR, et al. The Third ASRA Practice Advisory on Local Anesthetic Systemic Toxicity: Executive Summary 2017. <i>Reg Anesth Pain Med.</i> 2018;43(2):113–123."
+                  "html": "Neal JM, Barrington MJ, Fettiplace MR, et al. The Third ASRA Practice Advisory on Local Anesthetic Systemic Toxicity: Executive Summary 2017. <i>Reg Anesth Pain Med.</i> 2018;43(2):113–123. doi:10.1097/AAP.0000000000000720"
+                },
+                {
+                  "tier": "PRIMARY",
+                  "html": "Mörwald EE, Zubizarreta N, Cozowicz C, et al. Incidence of local anesthetic systemic toxicity in orthopedic patients receiving peripheral nerve blocks. <i>Reg Anesth Pain Med.</i> 2017;42(4):442–445. doi:10.1097/AAP.0000000000000544"
+                },
+                {
+                  "tier": "PRIMARY",
+                  "html": "Fettiplace M, Weinberg G, Nixon H, et al. The impact of local anesthetic systemic toxicity advisories on reporting to the National Poison Data System. <i>Reg Anesth Pain Med.</i> 2026;51(10):1205–1211. doi:10.1136/rapm-2025-106464"
+                },
+                {
+                  "tier": "PRIMARY",
+                  "html": "Di Gregorio G, Schwartz D, Ripper R, et al. Lipid emulsion is superior to vasopressin in a rodent model of resuscitation from toxin-induced cardiac arrest. <i>Crit Care Med.</i> 2009;37(3):993–999. doi:10.1097/CCM.0b013e3181961a12"
+                },
+                {
+                  "tier": "PRIMARY",
+                  "html": "Cho S. Comparison of 3 guideline lipid emulsion regimens for local anesthetic systemic toxicity: an in silico study. <i>Ewha Med J.</i> 2026. doi:10.12771/emj.2026.01648"
+                },
+                {
+                  "tier": "LABEL",
+                  "html": "Current US prescribing information (DailyMed): Xylocaine and lidocaine with epinephrine; Marcaine; Naropin; Polocaine; Nesacaine; Exparel. Values as adopted in the Critical Vector LA max-dose kit, 2026-12-05."
+                },
+                {
+                  "tier": "REVIEW",
+                  "html": "El-Boghdadly K, Pawa A, Chin KJ. Local anesthetic systemic toxicity: current perspectives. <i>Local Reg Anesth.</i> 2018;11:35–44. doi:10.2147/LRA.S154512"
+                },
+                {
+                  "tier": "GUIDELINE",
+                  "html": "Coté CJ, Wilson S; AAP, AAPD. Guidelines for monitoring and management of pediatric patients before, during, and after sedation. <i>Pediatrics.</i> 2019;143(6):e20191000. doi:10.1542/peds.2019-1000"
                 },
                 {
                   "tier": "REFERENCE",
@@ -2071,7 +2113,7 @@
                 },
                 {
                   "tier": "REFERENCE",
-                  "html": "Local anesthetic systemic toxicity — incidence/agent review. <i>PMC.</i> 2022 (PMC9512158)."
+                  "html": "Local anesthetic systemic toxicity (\"Five things to know about\"). <i>CMAJ.</i> 2022. doi:10.1503/cmaj.220835 (PMC9512158)."
                 }
               ]
             }
@@ -2110,9 +2152,9 @@
       "description": "RYR1-mediated hypermetabolic crisis. Dantrolene, room setup for the susceptible patient, genetics, recrudescence.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-03",
+      "reviewDue": "2027-06-04",
       "sections": [
         {
           "id": "treatment",
@@ -2501,9 +2543,9 @@
       "description": "Post-extubation laryngospasm's downstream complication, hydrostatic mechanism, why diuretics stay contested. Linked to the Laryngospasm file.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -3501,9 +3543,9 @@
       "description": "Four-stage ascending recognition, \"spinal after epidural\" as the classic setup, airway/hemodynamic support, NYSORA/WFSA-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -4173,9 +4215,9 @@
       "description": "Durant maneuver, precordial Doppler detection, PEEP's paradoxical-embolism trade-off, UpToDate/StatPearls-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -4524,9 +4566,9 @@
       "description": "The algorithm backbone every other file in this category plugs into — 2025 AHA drug timing, CPR quality, H's and T's each linked to its own deep dive.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-03",
+      "reviewDue": "2027-06-04",
       "sections": [
         {
           "id": "treatment",
@@ -4873,9 +4915,9 @@
       "description": "Calcium-shift-eliminate sequence, why arrest duration should be longer here, insulin-before-albuterol ordering. ILCOR 2025/AHA-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-03",
+      "reviewDue": "2027-06-04",
       "sections": [
         {
           "id": "treatment",
@@ -5565,9 +5607,9 @@
       "description": "Beck's triad present in only 10–40% of cases, \"last-drop\" pressure-volume curve, needle vs. surgical drainage decision. StatPearls/AMBOSS-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -6275,9 +6317,9 @@
       "description": "Vector change vs. DSED, why ERC won't recommend DSED despite positive trial data, low-flow time as the real ECPR clock. ERC 2025/ELSO-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -6636,9 +6678,9 @@
       "description": "2nd ICS-MCL vs 5th ICS-MAL site debate, finger thoracostomy vs needle, why nitrous oxide worsens it. StatPearls/NAEMSP-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -7318,9 +7360,9 @@
       "description": "HOTT framework, why REBOA's own trial was stopped for harm, the 10-minute thoracotomy window. ERC 2025-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -7655,9 +7697,9 @@
       "description": "High-dose insulin as metabolic support not antidote, why it beats escalating vasopressors, lipid rescue for lipophilic agents. EXTRIP/HIET-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-03",
+      "reviewDue": "2027-06-04",
       "sections": [
         {
           "id": "treatment",
@@ -8362,9 +8404,9 @@
       "description": "Nearly any arrhythmia except rapid SVT, why calcium avoidance is more contested than taught, hyperkalemia as a pump-poisoning severity marker.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-03",
+      "reviewDue": "2027-06-04",
       "sections": [
         {
           "id": "treatment",
@@ -9440,9 +9482,9 @@
       "description": "Sodium bicarbonate's dual mechanism, why phenytoin is specifically avoided, why respiratory acidosis is a second emergency. StatPearls/EMCrit-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-03",
+      "reviewDue": "2027-06-04",
       "sections": [
         {
           "id": "treatment",
@@ -9797,9 +9839,9 @@
       "description": "Peripartum collapse and DIC, SMFM checklist-aligned, 4-minute resuscitative hysterotomy, 1:1:1 massive transfusion.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -10152,9 +10194,9 @@
       "description": "Why magnesium and BP control are two separate tracks, clinical (not lab) toxicity monitoring, why delivery isn't delayed for magnesium. ACOG PB 222-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-03",
+      "reviewDue": "2027-06-04",
       "sections": [
         {
           "id": "treatment",
@@ -10517,9 +10559,9 @@
       "description": "4 T's differential, why tamponade works best before shock, why quantitative blood loss measurement changed outcomes. ACOG/FIGO-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-03",
+      "reviewDue": "2027-06-04",
       "sections": [
         {
           "id": "treatment",
@@ -10862,9 +10904,9 @@
       "description": "HELPERR sequence, why posterior arm delivery has the highest success rate despite not being first-line, why \"unpredictable and unpreventable\" shapes the whole prevention section. ACOG/RCOG-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -11211,9 +11253,9 @@
       "description": "No reliable predictor, abnormal CTG as the most consistent finding, why surgery is the only treatment. RCOG/ACOG-aligned — Continuum case cited only as illustrative.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -13035,9 +13077,9 @@
       "description": "Why immersion is 6-10x faster than any alternative, the specific ≥0.155°C/min target, why no drug (including dantrolene) helps. 2025 SCCM guideline-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -13419,9 +13461,9 @@
       "description": "Primary vs. secondary hypothermia as the key judgment call, why real-world stop-decisions lag guideline criteria, the rewarming-rate debate. ERC/ELSO 2025-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-03",
+      "reviewDue": "2027-12-04",
       "sections": [
         {
           "id": "treatment",
@@ -13798,9 +13840,9 @@
       "description": "1:1:1 ratio-based resuscitation, TXA's 3-hour window, calcium/lethal-triad management, TEG/ROTEM as complement not replacement.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-03",
+      "reviewDue": "2027-06-04",
       "sections": [
         {
           "id": "treatment",
