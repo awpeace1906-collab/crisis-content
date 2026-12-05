@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:54:00.355Z",
+  "generatedAt": "2026-12-05T05:08:07.203Z",
   "categories": [
     {
       "id": "airway",
@@ -79,9 +79,9 @@
       "description": "CICO decision tree, ASA 2022/DAS 2025-aligned, scalpel cric technique, LEMON/RODS/SHORT assessment tools.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -764,9 +764,9 @@
       "description": "AHTR vs. TRALI vs. TACO side-by-side, why TACO and TRALI need opposite fluid strategies, StatPearls/ASH-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -1127,9 +1127,9 @@
       "description": "Why post-event benzos can't undo recall, BIS vs. ETAC trial evidence, ASA Practice Advisory-aligned prevention and postop workup.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -1434,9 +1434,9 @@
       "description": "Gurd and Wilson criteria, supportive-care-only management, cerebral fat embolism as the easy-to-miss isolated-neuro variant.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -2152,9 +2152,9 @@
       "description": "RYR1-mediated hypermetabolic crisis. Dantrolene, room setup for the susceptible patient, genetics, recrudescence.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-04",
+      "reviewDue": "2027-06-05",
       "sections": [
         {
           "id": "treatment",
@@ -2543,9 +2543,9 @@
       "description": "Post-extubation laryngospasm's downstream complication, hydrostatic mechanism, why diuretics stay contested. Linked to the Laryngospasm file.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -3543,9 +3543,9 @@
       "description": "Four-stage ascending recognition, \"spinal after epidural\" as the classic setup, airway/hemodynamic support, NYSORA/WFSA-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -4215,9 +4215,9 @@
       "description": "Durant maneuver, precordial Doppler detection, PEEP's paradoxical-embolism trade-off, UpToDate/StatPearls-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -4566,9 +4566,9 @@
       "description": "The algorithm backbone every other file in this category plugs into — 2025 AHA drug timing, CPR quality, H's and T's each linked to its own deep dive.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-04",
+      "reviewDue": "2027-06-05",
       "sections": [
         {
           "id": "treatment",
@@ -4915,9 +4915,9 @@
       "description": "Calcium-shift-eliminate sequence, why arrest duration should be longer here, insulin-before-albuterol ordering. ILCOR 2025/AHA-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-04",
+      "reviewDue": "2027-06-05",
       "sections": [
         {
           "id": "treatment",
@@ -5607,9 +5607,9 @@
       "description": "Beck's triad present in only 10–40% of cases, \"last-drop\" pressure-volume curve, needle vs. surgical drainage decision. StatPearls/AMBOSS-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -6290,6 +6290,516 @@
       "secondaryCategories": []
     },
     {
+      "id": "post-rosc-care",
+      "type": "protocol",
+      "file": "CV_Crisis_Post_ROSC_Care.html",
+      "title": "Post-ROSC Care",
+      "kicker": "The Critical Vector · Crisis Management · Resuscitation / Post-Cardiac Arrest",
+      "subtitle": "The first hour after the pulse comes back: avoid the second hit (hypoxia, hypotension, fever), find and fix the cause, and protect the brain without writing anyone off too early. Where AHA 2025 and ERC-ESICM 2025 disagree, both numbers are shown.",
+      "badges": [
+        {
+          "color": "red",
+          "text": "POST-ARREST EMERGENCY"
+        },
+        {
+          "color": "teal",
+          "text": "AHA 2025 / ERC-ESICM 2025-ALIGNED"
+        },
+        {
+          "color": "amber",
+          "text": "NO PROGNOSIS BEFORE 72 H"
+        }
+      ],
+      "category": "resuscitation-acls-adjacent",
+      "categoryLabel": "Resuscitation & ACLS-Adjacent",
+      "categoryOrder": 3,
+      "color": "red",
+      "description": "First hour after ROSC: oxygen, PaCO2 and MAP targets, cath-lab triggers, fever prevention, EEG, and 72-hour multimodal prognostication. AHA 2025/ERC-ESICM 2025-aligned, disagreements shown.",
+      "reviewTier": 1,
+      "reviewTierIsDefault": false,
+      "lastVerified": "2026-12-05",
+      "lastVerifiedIsInferred": false,
+      "reviewDue": "2027-06-05",
+      "sections": [
+        {
+          "id": "treatment",
+          "num": "01",
+          "color": "red",
+          "title": "Emergency Management & Immediate Actions",
+          "tagline": "Run these in parallel, not in order. Most post-ROSC deaths in the first hours are re-arrest or shock; most later deaths are brain injury.",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "num": "1",
+                  "color": "red",
+                  "title": "Confirm ROSC and expect re-arrest",
+                  "html": "<p>Pulse, arterial waveform or a sustained rise in waveform ETCO₂. Leave the pads on and the defibrillator charged-ready; keep the code team in the room for the first minutes.</p>\n<p>If the patient was on mechanical CPR, leave the device in place but switched off until you trust the rhythm.</p>"
+                },
+                {
+                  "num": "2",
+                  "color": "amber",
+                  "title": "Airway and oxygen: 100% first, then titrate down",
+                  "html": "<p>Secure a definitive airway if not already done; confirm with waveform capnography.</p>\n<p>Give <span class=\"d\">FiO₂ 1.0</span> until SpO₂ or PaO₂ can be measured reliably, then titrate. <b>Avoid hypoxemia above all</b>; avoid sustained hyperoxia. Target <span class=\"d\">SpO₂ 94–98%</span> satisfies both AHA (90–98%) and ERC (94–98%) — see §05 for why the low end is not recommended early.</p>"
+                },
+                {
+                  "num": "3",
+                  "color": "teal",
+                  "title": "Ventilate to normocapnia",
+                  "html": "<p>Target <span class=\"d\">PaCO₂ 35–45 mmHg</span>. Lung-protective volumes, <span class=\"d\">6–8 mL/kg</span> ideal body weight (ERC).</p>\n<p>Get an arterial blood gas early — post-arrest hyperventilation is the default error, and hypocapnia drops cerebral blood flow. Recheck PaCO₂ often if the patient is cold.</p>"
+                },
+                {
+                  "num": "4",
+                  "color": "blue",
+                  "title": "Treat hypotension immediately",
+                  "html": "<p>Keep <span class=\"d\">MAP ≥65 mmHg</span> (AHA, Class 1). ERC-ESICM: MAP above 60–65 mmHg, higher if chronic hypertension or signs of ongoing hypoperfusion.</p>\n<p>Fluids if responsive, then a vasopressor. No guideline names a preferred vasopressor (AHA: evidence insufficient); norepinephrine is the usual first choice in practice. Place an arterial line early.</p>"
+                },
+                {
+                  "num": "5",
+                  "color": "red",
+                  "title": "12-lead ECG as soon as feasible — then decide on the cath lab",
+                  "html": "<p><b>Persistent ST elevation → emergent angiography</b>, whether or not the patient is comatose.</p>\n<p>No ST elevation but cardiogenic shock, recurrent VF/VT or ongoing ischemia → emergent angiography is reasonable.</p>\n<p>No ST elevation and stable → <b>do not rush to the lab</b>; COACT and TOMAHAWK showed no benefit of immediate angiography. Angiography before discharge if a cardiac cause is suspected.</p>"
+                },
+                {
+                  "num": "6",
+                  "color": "purple",
+                  "title": "Hunt the cause",
+                  "html": "<p>Point-of-care echo for tamponade, RV strain, LV function and volume status. Labs: ABG, lactate, potassium, glucose, troponin, tox screen as indicated.</p>\n<p>Consider head-to-pelvis CT (with CT pulmonary angiography) when the cause is unclear or there is no ST elevation — ERC-ESICM prioritizes it; AHA rates it \"may be reasonable.\" See §07.</p>"
+                },
+                {
+                  "num": "7",
+                  "color": "amber",
+                  "title": "Neuro check: do they follow commands?",
+                  "html": "<p>Check pupils, motor response and glucose. Avoid <span class=\"d\">glucose &lt;70</span> and <span class=\"d\">&gt;180 mg/dL</span> (AHA).</p>\n<p>Not following commands → start protocolized temperature control (step 8) and get an EEG (step 9). Use short-acting sedation; no routine neuromuscular blockade.</p>"
+                },
+                {
+                  "num": "8",
+                  "color": "teal",
+                  "title": "Start temperature control — prevent fever, everyone",
+                  "html": "<p>AHA: a deliberate target between <span class=\"d\">32–37.5 °C</span> for <span class=\"d\">≥36 h</span>. ERC-ESICM: actively prevent fever, <span class=\"d\">≤37.5 °C</span>, for 36–72 h; routine hypothermia not recommended. Both agree: <b>no fever</b>, continuous core temperature monitoring, feedback device if cooling.</p>\n<p><b>No rapid large-volume cold IV fluids prehospital</b> — more re-arrest and pulmonary edema, no benefit. If already mildly hypothermic, don't actively rewarm to normothermia; rewarm no faster than <span class=\"d\">0.5 °C/h</span>.</p>"
+                },
+                {
+                  "num": "9",
+                  "color": "blue",
+                  "title": "EEG for anyone not following commands",
+                  "html": "<p>Prompt EEG, ideally continuous. Treat clinical seizures; treating nonconvulsive seizures is reasonable. Levetiracetam or valproate first line (ERC). <b>No seizure prophylaxis.</b></p>\n<p>Do not treat myoclonus without an EEG correlate. Mandatory EEG if the patient is paralyzed.</p>"
+                },
+                {
+                  "num": "10",
+                  "color": "purple",
+                  "title": "Move them to the right place",
+                  "html": "ICU at a center that can do angiography, temperature control, EEG and multimodal prognostication. Hold all prognostic talk about withdrawal until §08 — the first hours tell you almost nothing."
+                }
+              ]
+            },
+            {
+              "type": "alert",
+              "color": "red",
+              "title": "The second hit is the one you control",
+              "html": "The arrest already happened. Hypoxemia, hypotension, hypocapnia, hypo- or hyperglycemia and fever in the next hours each add brain injury on top of it — and every one of them is preventable at the bedside."
+            },
+            {
+              "type": "alert",
+              "color": "amber",
+              "title": "Coming from Code Clock?",
+              "html": "Note the time of ROSC, total arrest time, initial rhythm, shocks delivered and epinephrine total. Those numbers feed the cath decision, the ECPR and temperature-control discussion and, days later, prognostication."
+            }
+          ]
+        },
+        {
+          "id": "review",
+          "num": "02",
+          "color": "teal",
+          "title": "Brief Review",
+          "tagline": null,
+          "blocks": [
+            {
+              "type": "box",
+              "color": "teal",
+              "html": "<p>Post-cardiac arrest syndrome has four parts: anoxic brain injury, post-arrest myocardial dysfunction, a systemic ischemia-reperfusion response that looks like sepsis, and whatever caused the arrest in the first place. Each needs its own plan, and they compete — the vasodilated, stunned heart needs pressure while the injured brain needs stable oxygen, carbon dioxide and temperature.</p>\n    <p>The past decade of trials mostly tested <i>how aggressive</i> to be and mostly found that moderate was enough: 33 °C was no better than 36 °C (TTM) or than fever prevention (TTM2); a MAP of 77 was no better than 63 (BOX); a liberal PaO₂ was no better than a restrictive one (BOX); mild hypercapnia was no better than normocapnia (TAME); immediate angiography without ST elevation was no better than delayed (COACT, TOMAHAWK). What survived is the basics, done reliably: no hypoxemia, no hypotension, normocapnia, no fever, find the cause, and wait before prognosticating.</p>"
+            },
+            {
+              "type": "xref",
+              "html": "<b>Related:</b> ACLS Algorithms Quick Reference (the arrest itself) · Targeted Temperature Management Initiation (HALO procedure — devices, shivering ladder, electrolyte shifts) · Refractory VF/pVT &amp; ECPR (post-ECPR care) · Hyperkalemic Cardiac Arrest · Peri-Arrest Pulmonary Embolism."
+            }
+          ]
+        },
+        {
+          "id": "signs",
+          "num": "03",
+          "color": "amber",
+          "title": "Recognition & Second-Hit Threats (In Place of \"Signs & Symptoms\")",
+          "tagline": null,
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Threat",
+                "What you see",
+                "What to do"
+              ],
+              "rows": [
+                [
+                  "Re-arrest",
+                  "Recurrent VF/VT, bradycardia, falling ETCO₂ or arterial pressure",
+                  "Pads on, antiarrhythmic if recurrent VF/VT, correct K⁺ and Mg²⁺, consider cath lab."
+                ],
+                [
+                  "Post-arrest shock",
+                  "Hypotension, rising lactate, poor urine output; often vasoplegia plus a stunned LV",
+                  "MAP ≥65, echo, vasopressor ± inotrope. Temporary mechanical support only in selected refractory shock, not routinely."
+                ],
+                [
+                  "Hypoxemia",
+                  "SpO₂ falling, aspiration, pulmonary edema, rib-fracture pneumothorax",
+                  "FiO₂ up, PEEP, chest film or ultrasound, decompress if needed."
+                ],
+                [
+                  "Overventilation",
+                  "Bagging fast after ROSC; low PaCO₂ on the first gas",
+                  "Slow down; set the ventilator; recheck ABG."
+                ],
+                [
+                  "Fever",
+                  "Temperature climbing in hours 12–72 (common and independently associated with worse outcome)",
+                  "Feedback device, antipyretic; continuous core temperature."
+                ],
+                [
+                  "Seizures / myoclonus",
+                  "Clinical seizures, or nothing visible if sedated or paralyzed",
+                  "EEG. Treat seizures; don't treat myoclonus that has no EEG correlate."
+                ],
+                [
+                  "Glucose swings",
+                  "Stress hyperglycemia early; hypoglycemia with insulin and rewarming",
+                  "Keep 70–180 mg/dL (AHA)."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prevention",
+          "num": "04",
+          "color": "blue",
+          "title": "Team & Bay Set-Up (In Place of \"Room Setup\")",
+          "tagline": null,
+          "blocks": [
+            {
+              "type": "box",
+              "color": "blue",
+              "html": "<ul>\n      <li><b>Assign a post-ROSC lead</b> as soon as the pulse is back — someone whose only job is the checklist in §01 while others manage the airway and drips.</li>\n      <li><b>Have a vasopressor infusion ready before you need it</b>; push-dose pressor drawn up for the gap.</li>\n      <li><b>Ventilator settings ready</b>: lung-protective volume, starting rate, FiO₂ 1.0 with a plan to wean.</li>\n      <li><b>12-lead within minutes</b>, transmitted to cardiology if the cath lab is off site.</li>\n      <li><b>Continuous core temperature probe</b> (esophageal or bladder) and a feedback temperature device available.</li>\n      <li><b>An agreed regional pathway</b> to a cardiac arrest center for hospitals without angiography, EEG or temperature-control capability.</li>\n    </ul>"
+            }
+          ]
+        },
+        {
+          "id": "numbers",
+          "num": "05",
+          "color": "teal",
+          "title": "Targets — Numbers to Know (In Place of \"Labs\")",
+          "tagline": null,
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Parameter",
+                "AHA 2025",
+                "ERC-ESICM 2025",
+                "Trial behind it"
+              ],
+              "rows": [
+                [
+                  "FiO₂ before measurement",
+                  "100% until SpO₂/PaO₂ reliable",
+                  "100% (or max available) until titration possible",
+                  "—"
+                ],
+                [
+                  "SpO₂",
+                  "90–98% (PaO₂ 60–105 mmHg)",
+                  "94–98% (PaO₂ 75–100 mmHg)",
+                  "BOX: PaO₂ 68–75 vs 98–105 no difference. EXACT: prehospital SpO₂ 90–94% vs 98–100% — lower arm had less survival (38% vs 48%, P=.05) and more hypoxic episodes."
+                ],
+                [
+                  "PaCO₂",
+                  "35–45 mmHg",
+                  "35–45 mmHg",
+                  "TAME: mild hypercapnia (50–55) no better than normocapnia."
+                ],
+                [
+                  "Blood pressure",
+                  "MAP ≥65 mmHg (Class 1)",
+                  "MAP &gt;60–65 mmHg; individualize",
+                  "BOX: MAP 77 vs 63 no difference in death or severe disability."
+                ],
+                [
+                  "Glucose",
+                  "Avoid &lt;70 and &gt;180 mg/dL",
+                  "Standard ICU glucose protocol",
+                  "—"
+                ],
+                [
+                  "Temperature",
+                  "32–37.5 °C, deliberate and protocolized, ≥36 h",
+                  "Fever prevention ≤37.5 °C for 36–72 h; no routine hypothermia",
+                  "TTM: 33 vs 36 °C no difference. TTM2: 33 °C vs normothermia (treat ≥37.8 °C) no difference. HYPERION: 33 vs 37 °C in nonshockable — more good outcomes (10.2% vs 5.7%)."
+                ],
+                [
+                  "Rewarming rate",
+                  "≤0.5 °C/h",
+                  "—",
+                  "—"
+                ],
+                [
+                  "Tidal volume",
+                  "—",
+                  "6–8 mL/kg ideal body weight",
+                  "—"
+                ],
+                [
+                  "Earliest prognostication",
+                  "≥72 h after normothermia and off sedation",
+                  "≥72 h after ROSC, confounders excluded",
+                  "—"
+                ]
+              ]
+            },
+            {
+              "type": "alert",
+              "color": "amber",
+              "title": "Where the guidelines disagree — and what this card does",
+              "html": "<b>SpO₂ floor:</b> AHA allows 90%, ERC wants 94%. EXACT is the reason to avoid the low end in the first hours, so §01 uses 94–98%, which meets both. <b>Temperature:</b> AHA still permits 32–36 °C; ERC does not recommend routine hypothermia. HYPERION's nonshockable signal is the main argument for keeping 33 °C on the table; TTM2 is the main argument against using it routinely. <b>MAP:</b> both floors sit near 65; whether a higher target (&gt;85) helps is being tested in STEPCARE, whose results were not yet published when this card was written."
+            }
+          ]
+        },
+        {
+          "id": "rationale",
+          "num": "06",
+          "color": "purple",
+          "title": "Rationale for Post-ROSC Management",
+          "tagline": null,
+          "blocks": [
+            {
+              "type": "box",
+              "color": "purple",
+              "html": "<p><b>Why 100% oxygen first, then down:</b> the danger in the first minutes is unrecognized hypoxemia, not hyperoxia. Pulse oximetry is unreliable in low-flow states and can overestimate saturation in darker skin, so oxygen comes down only once you can measure. EXACT showed that aiming low too early cost survival.</p>\n    <p><b>Why normocapnia:</b> CO₂ drives cerebral blood flow. Hyperventilation after ROSC narrows cerebral vessels in a brain that is already ischemic. TAME tested the opposite idea — mild hypercapnia to raise flow — and found no benefit, so the target is simply normal.</p>\n    <p><b>Why 65 and not higher by default:</b> cerebral autoregulation is shifted right in some post-arrest patients, which made a higher MAP attractive. BOX found no difference between 63 and 77, so the floor stays at 65 with room to individualize (chronic hypertension, oliguria, rising lactate).</p>\n    <p><b>Why \"temperature control\" replaced \"TTM\":</b> the benefit originally attributed to cooling to 33 °C did not hold up against 36 °C or against strict fever prevention. What does consistently harm is fever. The common ground of both guidelines is therefore active fever prevention in every comatose survivor, with deeper cooling a permitted option (AHA) rather than a default.</p>\n    <p><b>Why no reflex cath lab without ST elevation:</b> in COACT (shockable rhythms) and TOMAHAWK (all rhythms), immediate angiography in patients without ST elevation did not improve survival; in TOMAHAWK death or severe neurologic deficit was more frequent with the immediate strategy. Many of these arrests are not acute coronary occlusions, and a trip to the lab delays CT and other causes.</p>\n    <p><b>Why no seizure prophylaxis but early EEG:</b> seizures are common and often invisible in sedated patients. TELSTAR showed that aggressively suppressing rhythmic and periodic EEG patterns did not improve outcome, but clinical seizures still get treated — and you can only tell the difference with an EEG.</p>\n    <p><b>Why no routine antibiotics:</b> ANTHARTIC showed prophylactic antibiotics cut early ventilator-associated pneumonia (19% vs 34%) without changing mortality; guidelines leave it as uncertain benefit, with a low threshold to treat suspected pneumonia.</p>"
+            }
+          ]
+        },
+        {
+          "id": "ddx",
+          "num": "07",
+          "color": "blue",
+          "title": "Why Did They Arrest? (In Place of Differentials)",
+          "tagline": null,
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Cause",
+                "Clue",
+                "Next step"
+              ],
+              "rows": [
+                [
+                  "Acute coronary occlusion",
+                  "ST elevation; shockable rhythm; chest pain before collapse",
+                  "Emergent angiography; culprit-only PCI in shock (no immediate non-culprit PCI)."
+                ],
+                [
+                  "Primary arrhythmia / structural heart disease",
+                  "Young patient, normal coronaries, long QT, Brugada pattern, cardiomyopathy",
+                  "Electrophysiology workup, genetic testing; ICD discussion before discharge."
+                ],
+                [
+                  "Pulmonary embolism",
+                  "PEA arrest, dilated RV on echo, risk factors",
+                  "CT pulmonary angiography; see Peri-Arrest Pulmonary Embolism."
+                ],
+                [
+                  "Hypoxic / respiratory",
+                  "Asphyxia, drowning, asthma, opioid overdose",
+                  "Airway and ventilation; tox screen; see Opioid Overdose."
+                ],
+                [
+                  "Intracranial catastrophe",
+                  "Sudden headache before arrest, unequal pupils, no cardiac cause found",
+                  "Noncontrast head CT early (part of head-to-pelvis CT)."
+                ],
+                [
+                  "Electrolytes / metabolic",
+                  "Renal failure, dialysis, diuretics; peaked T waves",
+                  "K⁺, Mg²⁺, Ca²⁺; see Hyperkalemic Cardiac Arrest."
+                ],
+                [
+                  "Toxicologic",
+                  "Wide QRS, history, pill bottles",
+                  "Specific antidotes; see the Toxicologic files."
+                ],
+                [
+                  "Hemorrhage / aortic catastrophe",
+                  "Anemia, falling Hb, widened mediastinum, trauma",
+                  "CT; transfusion; surgery."
+                ],
+                [
+                  "CPR-related injury (not a cause, but a new problem)",
+                  "Rib fractures, pneumothorax, liver or spleen laceration",
+                  "Chest and abdominal imaging on the same CT."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "disposition",
+          "num": "08",
+          "color": "teal",
+          "title": "Neuroprognostication & Disposition",
+          "tagline": "No single test, no decision before 72 hours, and confounders excluded first. Early pessimism becomes a self-fulfilling prophecy.",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Predictor of poor outcome",
+                "AHA 2025 (used with other tests)",
+                "ERC-ESICM 2025 (≥2 of these = poor outcome likely)"
+              ],
+              "rows": [
+                [
+                  "Pupillary light reflex",
+                  "Bilaterally absent at ≥72 h",
+                  "Absent pupillary and corneal reflexes at ≥72 h"
+                ],
+                [
+                  "Corneal reflex",
+                  "Bilaterally absent at ≥72 h",
+                  "(combined with pupils, above)"
+                ],
+                [
+                  "SSEP",
+                  "Bilaterally absent N20 at ≥48 h",
+                  "Bilaterally absent N20 at ≥24 h"
+                ],
+                [
+                  "EEG",
+                  "Burst suppression at ≥72 h off sedation; status epilepticus persisting ≥72 h",
+                  "Highly malignant EEG (suppressed background, with or without periodic discharges, or burst suppression) after 24 h"
+                ],
+                [
+                  "Neuron-specific enolase",
+                  "High value within 72 h (no cutoff given)",
+                  "&gt;60 µg/L at 48 and/or 72 h; a rising trend"
+                ],
+                [
+                  "Myoclonus",
+                  "Undifferentiated myoclonus: uncertain value",
+                  "Status myoclonus ≤72 h"
+                ],
+                [
+                  "Imaging",
+                  "Reduced gray-white ratio on CT; extensive diffusion restriction on MRI at 2–7 days",
+                  "Diffuse, extensive anoxic injury on CT or MRI"
+                ]
+              ]
+            },
+            {
+              "type": "box",
+              "color": "teal",
+              "html": "<p><b>Signs that favor recovery</b> (AHA): withdrawal or better motor response; a continuous EEG background without discharges within 72 h; a normal NSE within 72 h. A <i>preserved</i> pupillary or corneal reflex alone does not predict a good outcome.</p>\n    <p><b>Myoclonus with a benign EEG background</b> can still mean a good outcome — ERC advises a wake-up trial days after the arrest.</p>\n    <p><b>Mechanical circulatory support:</b> consider only in highly selected refractory cardiogenic shock, run by an experienced team; not routine.</p>\n    <p><b>Organ donation:</b> consider in every patient who meets neurologic criteria for death and before any planned withdrawal of life-sustaining therapy (AHA, Class 1).</p>\n    <p><b>Survivorship:</b> plan rehabilitation and follow-up for cognitive, emotional and physical effects before discharge, and include family and caregivers.</p>"
+            },
+            {
+              "type": "alert",
+              "color": "amber",
+              "title": "The two guidelines don't time SSEP and EEG the same way",
+              "html": "ERC-ESICM accepts an absent N20 from 24 h and a highly malignant EEG after 24 h as qualifying findings; AHA's statements use 48 h for SSEP and 72 h off sedation for burst suppression. Both agree no decision is made before 72 h and none rests on a single test. Follow your institution's protocol and involve neurology."
+            }
+          ]
+        },
+        {
+          "id": "refs",
+          "num": "09",
+          "color": "amber",
+          "title": "References",
+          "tagline": null,
+          "blocks": [
+            {
+              "type": "sources",
+              "items": [
+                {
+                  "tier": "PRIMARY",
+                  "html": "Hirsch KG, Amorim E, Coppler PJ, et al. Part 11: Post-Cardiac Arrest Care: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. <i>Circulation.</i> 2025;152(16 Suppl 2):S673–S718. doi:10.1161/CIR.0000000000001375"
+                },
+                {
+                  "tier": "PRIMARY",
+                  "html": "Nolan JP, Sandroni C, Cariou A, et al. European Resuscitation Council and European Society of Intensive Care Medicine Guidelines 2025: Post-Resuscitation Care. <i>Resuscitation.</i> 2025;215 Suppl 1:110809. doi:10.1016/j.resuscitation.2025.110809 (also <i>Intensive Care Med.</i> 2025;51(12):2213–2288)"
+                },
+                {
+                  "tier": "EVIDENCE",
+                  "html": "Nielsen N, et al. Targeted Temperature Management at 33°C versus 36°C after Cardiac Arrest (TTM). <i>N Engl J Med.</i> 2013;369(23):2197–2206. doi:10.1056/NEJMoa1310519"
+                },
+                {
+                  "tier": "EVIDENCE",
+                  "html": "Dankiewicz J, et al. Hypothermia versus Normothermia after Out-of-Hospital Cardiac Arrest (TTM2). <i>N Engl J Med.</i> 2021;384(24):2283–2294. doi:10.1056/NEJMoa2100591"
+                },
+                {
+                  "tier": "EVIDENCE",
+                  "html": "Lascarrou JB, et al. Targeted Temperature Management for Cardiac Arrest with Nonshockable Rhythm (HYPERION). <i>N Engl J Med.</i> 2019;381(24):2327–2337. doi:10.1056/NEJMoa1906661"
+                },
+                {
+                  "tier": "EVIDENCE",
+                  "html": "Kim F, et al. Effect of Prehospital Induction of Mild Hypothermia on Survival and Neurological Status among Adults with Cardiac Arrest. <i>JAMA.</i> 2014;311(1):45–52. doi:10.1001/jama.2013.282173"
+                },
+                {
+                  "tier": "EVIDENCE",
+                  "html": "Kjaergaard J, et al. Blood-Pressure Targets in Comatose Survivors of Cardiac Arrest (BOX). <i>N Engl J Med.</i> 2022;387(16):1456–1466. doi:10.1056/NEJMoa2208687"
+                },
+                {
+                  "tier": "EVIDENCE",
+                  "html": "Schmidt H, et al. Oxygen Targets in Comatose Survivors of Cardiac Arrest (BOX). <i>N Engl J Med.</i> 2022;387(16):1467–1476. doi:10.1056/NEJMoa2208686"
+                },
+                {
+                  "tier": "EVIDENCE",
+                  "html": "Bernard SA, et al. Effect of Lower vs Higher Oxygen Saturation Targets on Survival to Hospital Discharge among Patients Resuscitated after Out-of-Hospital Cardiac Arrest (EXACT). <i>JAMA.</i> 2022;328(18):1818–1826. doi:10.1001/jama.2022.17701"
+                },
+                {
+                  "tier": "EVIDENCE",
+                  "html": "Eastwood G, et al. Mild Hypercapnia or Normocapnia after Out-of-Hospital Cardiac Arrest (TAME). <i>N Engl J Med.</i> 2023;389(1):45–57. doi:10.1056/NEJMoa2214552"
+                },
+                {
+                  "tier": "EVIDENCE",
+                  "html": "Lemkes JS, et al. Coronary Angiography after Cardiac Arrest without ST-Segment Elevation (COACT). <i>N Engl J Med.</i> 2019;380(15):1397–1407. doi:10.1056/NEJMoa1816897"
+                },
+                {
+                  "tier": "EVIDENCE",
+                  "html": "Desch S, et al. Angiography after Out-of-Hospital Cardiac Arrest without ST-Segment Elevation (TOMAHAWK). <i>N Engl J Med.</i> 2021;385(27):2544–2553. doi:10.1056/NEJMoa2101909"
+                },
+                {
+                  "tier": "EVIDENCE",
+                  "html": "Ruijter BJ, et al. Treating Rhythmic and Periodic EEG Patterns in Comatose Survivors of Cardiac Arrest (TELSTAR). <i>N Engl J Med.</i> 2022;386(8):724–734. doi:10.1056/NEJMoa2115998"
+                },
+                {
+                  "tier": "EVIDENCE",
+                  "html": "François B, et al. Prevention of Early Ventilator-Associated Pneumonia after Cardiac Arrest (ANTHARTIC). <i>N Engl J Med.</i> 2019;381(19):1831–1842. doi:10.1056/NEJMoa1812379"
+                },
+                {
+                  "tier": "REFERENCE",
+                  "html": "Kamp CB, et al. Sedation, Temperature and Pressure after Cardiac Arrest and Resuscitation — the STEPCARE Trial: A Statistical Analysis Plan. <i>Acta Anaesthesiol Scand.</i> 2025;69(5):e70033. doi:10.1111/aas.70033 (results pending at time of writing)"
+                },
+                {
+                  "tier": "REFERENCE",
+                  "html": "Resuscitation Council UK. Post-Resuscitation Care Guidelines 2025 (adaptation of ERC-ESICM 2025). resus.org.uk."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "footer": "The Critical Vector · Crisis Management series · Built for rapid recall under pressure, not as a substitute for institutional protocol or real-time specialist consultation during a live event. Adult post-arrest care only — pediatric post-ROSC care follows PALS/ERC Pediatric Life Support targets. Neuroprognostication and withdrawal decisions belong to a multidisciplinary team, never to a single test or a single card.",
+      "entryOrder": 50,
+      "secondaryCategories": []
+    },
+    {
       "id": "refractory-vfpvt-ecpr",
       "type": "protocol",
       "file": "CV_Crisis_Refractory_VF_ECPR.html",
@@ -6313,13 +6823,13 @@
       "category": "resuscitation-acls-adjacent",
       "categoryLabel": "Resuscitation & ACLS-Adjacent",
       "categoryOrder": 3,
-      "color": "red",
+      "color": "amber",
       "description": "Vector change vs. DSED, why ERC won't recommend DSED despite positive trial data, low-flow time as the real ECPR clock. ERC 2025/ELSO-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -6674,13 +7184,13 @@
       "category": "resuscitation-acls-adjacent",
       "categoryLabel": "Resuscitation & ACLS-Adjacent",
       "categoryOrder": 3,
-      "color": "amber",
+      "color": "teal",
       "description": "2nd ICS-MCL vs 5th ICS-MAL site debate, finger thoracostomy vs needle, why nitrous oxide worsens it. StatPearls/NAEMSP-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -7019,7 +7529,7 @@
       "category": "resuscitation-acls-adjacent",
       "categoryLabel": "Resuscitation & ACLS-Adjacent",
       "categoryOrder": 3,
-      "color": "teal",
+      "color": "blue",
       "description": "Magnesium works regardless of serum level, overdrive pacing/isoproterenol, why amiodarone is contraindicated here. 2017 AHA/ACC/HRS-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
@@ -7356,13 +7866,13 @@
       "category": "resuscitation-acls-adjacent",
       "categoryLabel": "Resuscitation & ACLS-Adjacent",
       "categoryOrder": 3,
-      "color": "blue",
+      "color": "purple",
       "description": "HOTT framework, why REBOA's own trial was stopped for harm, the 10-minute thoracotomy window. ERC 2025-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -7693,13 +8203,13 @@
       "category": "toxicologic",
       "categoryLabel": "Toxicologic",
       "categoryOrder": 4,
-      "color": "purple",
+      "color": "red",
       "description": "High-dose insulin as metabolic support not antidote, why it beats escalating vasopressors, lipid rescue for lipophilic agents. EXTRIP/HIET-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-04",
+      "reviewDue": "2027-06-05",
       "sections": [
         {
           "id": "treatment",
@@ -8050,7 +8560,7 @@
       "category": "toxicologic",
       "categoryLabel": "Toxicologic",
       "categoryOrder": 4,
-      "color": "red",
+      "color": "amber",
       "description": "Benzodiazepines first, the real nuance behind the beta-blocker rule, cocaine as a sodium-channel blocker. StatPearls/CorePendium-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
@@ -8400,13 +8910,13 @@
       "category": "toxicologic",
       "categoryLabel": "Toxicologic",
       "categoryOrder": 4,
-      "color": "amber",
+      "color": "teal",
       "description": "Nearly any arrhythmia except rapid SVT, why calcium avoidance is more contested than taught, hyperkalemia as a pump-poisoning severity marker.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-04",
+      "reviewDue": "2027-06-05",
       "sections": [
         {
           "id": "treatment",
@@ -8753,7 +9263,7 @@
       "category": "toxicologic",
       "categoryLabel": "Toxicologic",
       "categoryOrder": 4,
-      "color": "teal",
+      "color": "blue",
       "description": "Titrate to respiration not consciousness, buprenorphine's unique dosing, re-narcotization and monitoring duration. StatPearls/ACMT-AACT-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
@@ -9098,7 +9608,7 @@
       "category": "toxicologic",
       "categoryLabel": "Toxicologic",
       "categoryOrder": 4,
-      "color": "blue",
+      "color": "purple",
       "description": "Side-by-side signs table, why cyproheptadine's evidence is weaker than its reputation, the dual-track algorithm for undifferentiated cases. IAEM 2024-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
@@ -9478,13 +9988,13 @@
       "category": "toxicologic",
       "categoryLabel": "Toxicologic",
       "categoryOrder": 4,
-      "color": "purple",
+      "color": "red",
       "description": "Sodium bicarbonate's dual mechanism, why phenytoin is specifically avoided, why respiratory acidosis is a second emergency. StatPearls/EMCrit-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-04",
+      "reviewDue": "2027-06-05",
       "sections": [
         {
           "id": "treatment",
@@ -9835,13 +10345,13 @@
       "category": "obstetric",
       "categoryLabel": "Obstetric",
       "categoryOrder": 5,
-      "color": "red",
+      "color": "amber",
       "description": "Peripartum collapse and DIC, SMFM checklist-aligned, 4-minute resuscitative hysterotomy, 1:1:1 massive transfusion.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -10190,13 +10700,13 @@
       "category": "obstetric",
       "categoryLabel": "Obstetric",
       "categoryOrder": 5,
-      "color": "amber",
+      "color": "teal",
       "description": "Why magnesium and BP control are two separate tracks, clinical (not lab) toxicity monitoring, why delivery isn't delayed for magnesium. ACOG PB 222-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-04",
+      "reviewDue": "2027-06-05",
       "sections": [
         {
           "id": "treatment",
@@ -10555,13 +11065,13 @@
       "category": "obstetric",
       "categoryLabel": "Obstetric",
       "categoryOrder": 5,
-      "color": "teal",
+      "color": "blue",
       "description": "4 T's differential, why tamponade works best before shock, why quantitative blood loss measurement changed outcomes. ACOG/FIGO-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-04",
+      "reviewDue": "2027-06-05",
       "sections": [
         {
           "id": "treatment",
@@ -10900,13 +11410,13 @@
       "category": "obstetric",
       "categoryLabel": "Obstetric",
       "categoryOrder": 5,
-      "color": "blue",
+      "color": "purple",
       "description": "HELPERR sequence, why posterior arm delivery has the highest success rate despite not being first-line, why \"unpredictable and unpreventable\" shapes the whole prevention section. ACOG/RCOG-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -11249,13 +11759,13 @@
       "category": "obstetric",
       "categoryLabel": "Obstetric",
       "categoryOrder": 5,
-      "color": "purple",
+      "color": "red",
       "description": "No reliable predictor, abnormal CTG as the most consistent finding, why surgery is the only treatment. RCOG/ACOG-aligned — Continuum case cited only as illustrative.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -11600,7 +12110,7 @@
       "category": "pediatric-neonatal",
       "categoryLabel": "Pediatric / Neonatal",
       "categoryOrder": 6,
-      "color": "red",
+      "color": "amber",
       "description": "Why the airway exam itself is dangerous in suspected epiglottitis, why dexamethasone goes to nearly all croup regardless of severity, epi's rebound explained. AAP/CPS-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
@@ -11966,7 +12476,7 @@
       "category": "pediatric-neonatal",
       "categoryLabel": "Pediatric / Neonatal",
       "categoryOrder": 6,
-      "color": "amber",
+      "color": "teal",
       "description": "Why ventilation, not epinephrine, is the core intervention; real-world epi timing lags guideline targets by minutes. AHA/AAP 9th edition (Oct 2025)-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
@@ -12327,7 +12837,7 @@
       "category": "pediatric-neonatal",
       "categoryLabel": "Pediatric / Neonatal",
       "categoryOrder": 6,
-      "color": "teal",
+      "color": "blue",
       "description": "Why fluid strategy genuinely diverges by resource setting, the FEAST trial's early-stopped-for-harm result, why hypotension is a late warning sign. 2026 SSC pediatric guidelines-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
@@ -12680,7 +13190,7 @@
       "category": "environmental-prehospital",
       "categoryLabel": "Environmental / Prehospital",
       "categoryOrder": 7,
-      "color": "blue",
+      "color": "purple",
       "description": "Why standard TCCC permissive hypotension doesn't apply here, MARCH-first sequencing, why calcium is given despite hypocalcemia. JTS/TCCC-aligned.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
@@ -13073,13 +13583,13 @@
       "category": "environmental-prehospital",
       "categoryLabel": "Environmental / Prehospital",
       "categoryOrder": 7,
-      "color": "purple",
+      "color": "red",
       "description": "Why immersion is 6-10x faster than any alternative, the specific ≥0.155°C/min target, why no drug (including dantrolene) helps. 2025 SCCM guideline-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -13457,13 +13967,13 @@
       "category": "environmental-prehospital",
       "categoryLabel": "Environmental / Prehospital",
       "categoryOrder": 7,
-      "color": "red",
+      "color": "amber",
       "description": "Primary vs. secondary hypothermia as the key judgment call, why real-world stop-decisions lag guideline criteria, the rewarming-rate debate. ERC/ELSO 2025-aligned.",
       "reviewTier": 2,
       "reviewTierIsDefault": true,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-12-04",
+      "reviewDue": "2027-12-05",
       "sections": [
         {
           "id": "treatment",
@@ -13836,13 +14346,13 @@
       "category": "trauma-resuscitation-procedures",
       "categoryLabel": "Trauma & Critical Care",
       "categoryOrder": 8,
-      "color": "amber",
+      "color": "teal",
       "description": "1:1:1 ratio-based resuscitation, TXA's 3-hour window, calcium/lethal-triad management, TEG/ROTEM as complement not replacement.",
       "reviewTier": 1,
       "reviewTierIsDefault": false,
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-05",
       "lastVerifiedIsInferred": true,
-      "reviewDue": "2027-06-04",
+      "reviewDue": "2027-06-05",
       "sections": [
         {
           "id": "treatment",
